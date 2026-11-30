@@ -6,7 +6,7 @@
   <subtitle
     type="text"></subtitle>
   <id>serviceChanges</id>
-  <updated>2026-11-27T10:35:58Z</updated>
+  <updated>2026-11-30T07:45:02Z</updated>
   <entry>
     <id>81264</id>
     <title
@@ -184,7 +184,7 @@ Tidsangivelse: 15. december 2026&#xD;
     <id>81641</id>
     <title
       type="text">Ny versioner af fildownload for BBR, CVR, EJF, CPR og MAT den 15. december 2026</title>
-    <updated>2026-11-23T12:02:44Z</updated>
+    <updated>2026-11-30T07:45:02Z</updated>
     <link
       rel="alternate"
       href="https://datafordeler.dk/drift/aendringer/81641" />
@@ -193,9 +193,11 @@ Tidsangivelse: 15. december 2026&#xD;
 
 15. december 2026 kommer der nye versioner af fildownload for BBR, CVR, EJF, CPR og MAT på Datafordeleren.
 
-De nye versioner indeholder en rettelse til datotidstemplet for minimumsdatering i JSON fildownload, som fremadrettet er defineret i UTC tid, der ligeledes er anvendt for alle andre datotidsstempler på Datafordeleren.
+Ændringen vedrører JSON formatet og datotidsstemplet 0001-01-01T00:00:00, som fremadrettet er defineret i UTC tid 0001-01-01T00:00:00Z. Andre datotidsstempler tidsstempler anvender UTC tid. 
 
-Anvendere skal være opmærksom på, at de nye versioner kan kræve ændringer i egne systemer, hvis de er sat op med en eksplicit håndtering af minimumsdatering.
+Anvendere skal være opmærksom på, at de nye versioner kan kræve ændringer i egne systemer, hvis de er sat op med en eksplicit håndtering af 0001-01-01T00:00:00.
+
+Ændringen bliver tilgængelig i fildownload BBR version 4, CVR version 2, CPR version 2, EJF version 2, EJF Custom version 2 og MAT version 4.
 
 De nye versioner kommer på Test06 den 24. november 2026.&#xD;
 Register: Bygnings- og Boligregisteret (BBR), Det Centrale Personregister (CPR), Det Centrale Virksomhedsregister (CVR), Ejerfortegnelsen (EJF), Matriklen (MAT)&#xD;
