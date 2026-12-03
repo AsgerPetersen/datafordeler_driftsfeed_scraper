@@ -6,47 +6,7 @@
   <subtitle
     type="text"></subtitle>
   <id>serviceMessages</id>
-  <updated>2026-12-02T08:13:53Z</updated>
-  <entry>
-    <id>79922</id>
-    <title
-      type="text">Filudtræk kun tilgængelige i Selvbetjeningen efter 29. oktober</title>
-    <updated>2026-10-30T13:15:00Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/79922" />
-    <content
-      type="text">Besked: Filudtræk kun tilgængelige i Selvbetjeningen efter 29. oktober
-
-Efter 29. oktober 2026 er det ikke længere muligt at oprette abonnement på Filudtræk via Dataoversigten på datafordeler.dk. Det er stadig muligt at benytte selfservice.datafordeler.dk. 
-
-Filudtræk bliver udfaset pr. 15. januar 2027, og vi anbefaler at hente data via Fildownload og GraphQL med API-key eller OAuth.&#xD;
-Register: Alle&#xD;
-Service: Filudtræk (FTP)&#xD;
-Status: Løst&#xD;
-Sagsreference: 79922&#xD;
-</content>
-  </entry>
-  <entry>
-    <id>81008</id>
-    <title
-      type="text">Filudtræk kun tilgængelige i eksisterende abonnementer</title>
-    <updated>2026-11-05T12:30:31Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/81008" />
-    <content
-      type="text">Besked: Filudtræk kun tilgængelige i eksisterende abonnementer
-
-I forbindelse med udfasningen af Filudtræk den 15. januar 2027 er det ikke længere muligt at oprette nye abonnementer på Filudtræk. Det er heller ikke længere muligt at redigere i brugerdefinerede abonnementer på Filudtræk.
-
-Filudtræk bliver udfaset den 15. januar 2027, og vi anbefaler at hente data via Fildownload og GraphQL med API-key eller OAuth.&#xD;
-Register: Alle&#xD;
-Service: Filudtræk (FTP)&#xD;
-Status: I gang&#xD;
-Sagsreference: 81008&#xD;
-</content>
-  </entry>
+  <updated>2026-12-02T10:31:52Z</updated>
   <entry>
     <id>75014</id>
     <title
@@ -143,102 +103,6 @@ Sagsreference: 80502&#xD;
 </content>
   </entry>
   <entry>
-    <id>80261</id>
-    <title
-      type="text">PROD servicevindue mandag den 16. november fra klokken 18:00 til klokken 23:00 - flyttet fra den 9. november</title>
-    <updated>2026-11-17T07:38:02Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/80261" />
-    <content
-      type="text">Besked: PROD servicevindue mandag den 16. november fra klokken 18:00 til klokken 23:00
-
-09.11.2016: Servicevinduet den 9. november er flyttet til mandag den 16. november klokken 18.00 til 23.00
-
-Der er planlagt servicevindue på PROD mandag den 16. november 2026 fra klokken 18:00 til klokken 23:00.
-
-Anvendere kan i tidsrummet opleve sporadisk nedetid på op til en time på GraphQL-tjenester, webservices, Fildownload (HTTPS) og på Datafordeler Administration.&#xD;
-Register: Alle&#xD;
-Service: Webservice, Selvbetjening, Fildownload (HTTPS)&#xD;
-Status: Gennemført&#xD;
-Sagsreference: 80261&#xD;
-Periode start: 1/1/0001 12:00:00 AM&#xD;
-Periode slut: 1/1/0001 12:00:00 AM&#xD;
-</content>
-  </entry>
-  <entry>
-    <id>82201</id>
-    <title
-      type="text">Test06 servicevindue tirsdag den 1. december fra klokken 10:00 til klokken 16:00</title>
-    <updated>2026-12-02T08:13:32Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/82201" />
-    <content
-      type="text">Besked: Test06 servicevindue tirsdag den 1. december fra klokken 10:00 til klokken 16:00
-
-Der er planlagt servicevindue på Test06 tirsdag den 1. december 2026 fra klokken 10:00 til klokken 16:00.
-
-Der vil i tidsrummet være nedetid i testmiljøet på webservices, GraphQL-tjenester, Filudtræk (FTP), Fildownload (HTTPS), dataopdatering og hændelser, samt på testmiljøets Selvbetjening og Datafordeler Administration.  &#xD;
-Register: Alle&#xD;
-Service: Webservice, Hændelser, Dataopdatering, Fildownload (HTTPS), GraphQL, Datafordeler Administration&#xD;
-Status: Gennemført&#xD;
-Sagsreference: 82201&#xD;
-Periode start: 1/1/0001 12:00:00 AM&#xD;
-Periode slut: 1/1/0001 12:00:00 AM&#xD;
-</content>
-  </entry>
-  <entry>
-    <id>80394</id>
-    <title
-      type="text">Test04 servicevindue tirsdag den 17. november fra klokken 10:00 til klokken 15:00</title>
-    <updated>2026-11-17T13:57:11Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/80394" />
-    <content
-      type="text">Besked: Test04 servicevindue tirsdag den 17. november fra klokken 10:00 til klokken 15:00
-
-04.11.2026 klokken 08:55: Det planlagte servicevindue flyttes til tirsdag den 17. november fra klokken 10:00 til klokken 15:00.
-
-Der er planlagt servicevindue på Test04 onsdag den 4. november 2026 fra klokken 10:00 til klokken 15:00.
-
-Der vil i tidsrummet være nedetid i testmiljøet på GraphQL-tjenester, webservices, Fildownload (HTTPS) og på testmiljøets Datafordeler Administration.&#xD;
-Register: Alle&#xD;
-Service: Webservice, Selvbetjening, Fildownload (HTTPS)&#xD;
-Status: Gennemført&#xD;
-Sagsreference: 80394&#xD;
-Periode start: 1/1/0001 12:00:00 AM&#xD;
-Periode slut: 1/1/0001 12:00:00 AM&#xD;
-</content>
-  </entry>
-  <entry>
-    <id>81405</id>
-    <title
-      type="text">Test04 og Test06 servicevindue tirsdag den 1. december fra klokken 17:00 til klokken 02:00</title>
-    <updated>2026-12-02T08:13:53Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/81405" />
-    <content
-      type="text">Besked: Test04 og Test06 servicevindue tirsdag den 1. december fra klokken 17:00 til klokken 02:00
-
-18.11.2026: Det planlagte servicevindue flyttes til tirsdag den 1. december fra klokken 17:00 til klokken 02:00.
-
-Der er planlagt servicevindue på Test04 og Test06, tirsdag den 1. december 2026 fra klokken 17:00 til klokken 02:00.
-
-Test-miljøerne vil være utilgængelige i hele perioden både på webservices, Fildownload (HTTPS) og Filudtræk (FTP), samt test-miljøernes Administrationsportal, Selvbetjening og Datafordeler Administration.
-
-Dataopdatering og hændelser på test-miljøerne vil i hele tidsrummet være sat på pause.  &#xD;
-Register: Alle&#xD;
-Service: Webservice, Filudtræk (FTP), Hændelser, Dataopdatering, Selvbetjening, Fildownload (HTTPS)&#xD;
-Status: Gennemført&#xD;
-Sagsreference: 81405&#xD;
-Periode start: 1/1/0001 12:00:00 AM&#xD;
-Periode slut: 1/1/0001 12:00:00 AM&#xD;
-</content>
-  </entry>
-  <entry>
     <id>81406</id>
     <title
       type="text">PROD servicevindue mandag den 7. december fra klokken 17:30 til klokken 19:30</title>
@@ -279,6 +143,25 @@ Periode slut: 1/1/0001 12:00:00 AM&#xD;
 Register: Alle&#xD;
 Status: I gang&#xD;
 Sagsreference: 78219&#xD;
+</content>
+  </entry>
+  <entry>
+    <id>82242</id>
+    <title
+      type="text">Ring til support, hvis formular fejler</title>
+    <updated>2026-12-02T10:31:52Z</updated>
+    <link
+      rel="alternate"
+      href="https://datafordeler.dk/drift/meddelelser/82242" />
+    <content
+      type="text">Besked: Ring til support, hvis formular fejler
+
+02.12.2026 klokken 11:25: Formular til Support er tilbage i normal drift.
+
+02.12.2026 klokken 10:25: Formular til support på datafordeler.dk fejler for nogle anvendere. Får du en fejl, når du vil bekræfte og sende din henvendelse, kan du ringe til Support i stedet på 33 34 89 77. Vi arbejder på at få formularen tilbage i normal drift. &#xD;
+Register: Alle&#xD;
+Status: Løst&#xD;
+Sagsreference: 82242&#xD;
 </content>
   </entry>
 </feed>

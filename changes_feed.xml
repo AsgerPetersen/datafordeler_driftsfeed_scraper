@@ -6,7 +6,7 @@
   <subtitle
     type="text"></subtitle>
   <id>serviceChanges</id>
-  <updated>2026-12-01T11:14:20Z</updated>
+  <updated>2026-12-03T10:12:46Z</updated>
   <entry>
     <id>81264</id>
     <title
@@ -211,7 +211,7 @@ Tidsangivelse: 15. december 2026&#xD;
     <id>79225</id>
     <title
       type="text">Ændring på CPR GraphQL CprCustomPublicSector 16. november 2026</title>
-    <updated>2026-11-09T14:27:47Z</updated>
+    <updated>2026-12-03T10:12:46Z</updated>
     <link
       rel="alternate"
       href="https://datafordeler.dk/drift/aendringer/79225" />
@@ -224,10 +224,10 @@ Den 16. november 2026 bliver det muligt at filtrere på darAdresse med "equals"-
 
 Anvendere skal være opmærksom på, at ændringen kun bliver udstillet i version 5 af GraphQL-tjenesten.
 
-Version 5 af CprCustomPublicSector bliver lagt på Test06 den 22. september 2026.&#xD;
+Version 5 af CprCustomPublicSector bliver lagt på Test06 den 22. september 2026. &#xD;
 Register: Det Centrale Personregister (CPR)&#xD;
 Service: Webservice&#xD;
-Status: Planlagt&#xD;
+Status: Gennemført&#xD;
 Sagsreference: 79225&#xD;
 Tidsangivelse: 16. november 2026&#xD;
 </content>
