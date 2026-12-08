@@ -6,7 +6,7 @@
   <subtitle
     type="text"></subtitle>
   <id>serviceMessages</id>
-  <updated>2026-12-04T12:36:20Z</updated>
+  <updated>2026-12-08T09:33:29Z</updated>
   <entry>
     <id>82153</id>
     <title
@@ -155,6 +155,28 @@ Register: Alle&#xD;
 Service: Webservice, Filudtræk (FTP), Hændelser, Dataopdatering, Selvbetjening, Fildownload (HTTPS), GraphQL, Datafordeler Administration&#xD;
 Status: Planlagt&#xD;
 Sagsreference: 82158&#xD;
+Periode start: 1/1/0001 12:00:00 AM&#xD;
+Periode slut: 1/1/0001 12:00:00 AM&#xD;
+</content>
+  </entry>
+  <entry>
+    <id>82351</id>
+    <title
+      type="text">Test04 servicevindue torsdag den 17. december fra klokken 10:00 til klokken 16:00</title>
+    <updated>2026-12-08T09:33:29Z</updated>
+    <link
+      rel="alternate"
+      href="https://datafordeler.dk/drift/meddelelser/82351" />
+    <content
+      type="text">Besked: Test04 servicevindue torsdag den 17. december fra klokken 10:00 til klokken 16:00
+
+Der er planlagt servicevindue på Test04 torsdag den 17. december 2026 fra klokken 10:00 til klokken 16:00.
+
+Der vil i tidsrummet være nedetid i testmiljøet på webservices, GraphQL-tjenester, Filudtræk (FTP), Fildownload (HTTPS), dataopdatering og hændelser, samt på testmiljøets Selvbetjening og Datafordeler Administration.&#xD;
+Register: Alle&#xD;
+Service: Webservice, Filudtræk (FTP), Hændelser, Dataopdatering, Selvbetjening, Fildownload (HTTPS), GraphQL, Datafordeler Administration&#xD;
+Status: Planlagt&#xD;
+Sagsreference: 82351&#xD;
 Periode start: 1/1/0001 12:00:00 AM&#xD;
 Periode slut: 1/1/0001 12:00:00 AM&#xD;
 </content>
