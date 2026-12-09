@@ -6,7 +6,7 @@
   <subtitle
     type="text"></subtitle>
   <id>serviceMessages</id>
-  <updated>2026-12-08T09:33:29Z</updated>
+  <updated>2026-12-09T18:05:53Z</updated>
   <entry>
     <id>82153</id>
     <title
@@ -182,23 +182,25 @@ Periode slut: 1/1/0001 12:00:00 AM&#xD;
 </content>
   </entry>
   <entry>
-    <id>81406</id>
+    <id>82716</id>
     <title
-      type="text">PROD servicevindue mandag den 7. december fra klokken 17:30 til klokken 19:30</title>
-    <updated>2026-11-17T09:12:44Z</updated>
+      type="text">Test04 og Test06 servicevindue onsdag den 9. december fra klokken 17:00 til klokken 20:00</title>
+    <updated>2026-12-09T18:05:53Z</updated>
     <link
       rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/81406" />
+      href="https://datafordeler.dk/drift/meddelelser/82716" />
     <content
-      type="text">Besked: PROD servicevindue mandag den 7. december fra klokken 17:30 til klokken 19:30
+      type="text">Besked: Test04 og Test06 servicevindue onsdag den 9. december fra klokken 17:00 til klokken 20:00
 
-Der er planlagt servicevindue på PROD mandag den 7. december 2026 klokken 17:30 til klokken 19:30.
+09.12.2026 Klokken 19:00: Test04 og Test06 er tilgængelig igen.
 
-Der vil i tidsrummet være nedetid på Fildownload (HTTPS), Filudtræk (FTP), hændelser og dataopdatering.&#xD;
+Der gennemføres et planlagt servicevindue på Test04 og Test06 onsdag den 9. december 2026 fra klokken 17:00 til klokken 20:00.
+
+Der vil i tidsrummet være nedetid på testmiljøerne.&#xD;
 Register: Alle&#xD;
-Service: Filudtræk (FTP), Hændelser, Dataopdatering, Fildownload (HTTPS)&#xD;
-Status: Planlagt&#xD;
-Sagsreference: 81406&#xD;
+Service: Webservice, Filudtræk (FTP), Hændelser, Dataopdatering, Selvbetjening, Fildownload (HTTPS), GraphQL, Datafordeler Administration&#xD;
+Status: Gennemført&#xD;
+Sagsreference: 82716&#xD;
 Periode start: 1/1/0001 12:00:00 AM&#xD;
 Periode slut: 1/1/0001 12:00:00 AM&#xD;
 </content>
