@@ -6,7 +6,30 @@
   <subtitle
     type="text"></subtitle>
   <id>serviceMessages</id>
-  <updated>2026-12-09T18:05:53Z</updated>
+  <updated>2026-12-10T08:38:18Z</updated>
+  <entry>
+    <id>82723</id>
+    <title
+      type="text">Region Østdanmark er en del af DAGI</title>
+    <updated>2026-12-10T08:38:18Z</updated>
+    <link
+      rel="alternate"
+      href="https://datafordeler.dk/drift/meddelelser/82723" />
+    <content
+      type="text">Besked: Region Østdanmark er en del af DAGI
+
+DAGI på Datafordeleren er pr. 09.12.2026 opdateret med Region Østdanmark. Data er fremdateret og gælder fra  01.01 2027. På samme tid er er data om Region Sjælland og Region Hovedstaden blevet fremdateret til kun at gælde til 01.01.2027. 
+
+De berørte kommuner er også blevet opdateret med en version, hvor tilknytningen vil være til den nye region gældende fra 01.01.2027.
+
+Det vil i 2026 være muligt at hente den nye geometri, navn og regionskode for Region Østdanmark via et temporalt total download i Datafordeleren, der bliver dannet søndag 13.12.2026.  Deltadownload fra 10.12.2026 vil også indeholde ændringerne i regionerne og kommuner. Det vil også være muligt at finde de gældende regioner i 2027 via entitetsbaseret GraphQL i Datafordeleren. Region Østdanmark er først tilgængelig i current download og i WFS efter årsskiftet 2026/27.
+
+DMI, Kort og Grunddatas nye søgesystem Bifrost på Dataforsyningen søger ikke i fremtidige objekter. Det vil derfor først være muligt at søge på Region Østdanmark eller begrænse søgning på adresse til denne region via Bifrost i 2027.&#xD;
+Register: Danmarks Administrative Geografiske Inddeling (DAGI)&#xD;
+Status: I gang&#xD;
+Sagsreference: 82723&#xD;
+</content>
+  </entry>
   <entry>
     <id>82153</id>
     <title
@@ -71,35 +94,6 @@ Læs mere om ophør af paralleldrift på Datafordeleren og transitionsnetværket
 Register: Alle&#xD;
 Status: I gang&#xD;
 Sagsreference: 75014&#xD;
-</content>
-  </entry>
-  <entry>
-    <id>80815</id>
-    <title
-      type="text">Dataforsyningen flytter til ny driftsplatform</title>
-    <updated>2026-11-03T13:46:55Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/80815" />
-    <content
-      type="text">Besked: Dataforsyningen flytter til ny driftsplatform
-
-Der er stort overlap mellem anvenderne af Dataforsyningen og Datafordeleren. Vi opfordrer derfor til, at du videreformidler nedenstående information til relevante kolleger og samarbejdspartnere.
-
-Dataforsyningen flytter til en ny driftsplatform den 30. november 2026. Er du anvender af Dataforsyningen, eller bruger du Gsearch, skal du være opmærksom på:
-
-	Servicevinduet sker torsdag den 26. november klokken 16:00 til mandag den 30. november klokken 08:00. Dataforsyningen er ikke tilgængelig i det tidsrum.
-	Fra mandag den 30. november er de mest kritiske tjenester tilgængelige på den nye platform, mens de resterende følger i løbet af første kvartal 2027.
-	Alle tjenester kræver fremover login. Adgangen er fortsat gratis, og har du allerede en konto, flytter den med. Fra 30. november kan brugerkonti også tilknyttes en organisation.
-	API-nøgler får begrænset levetid: op til 2 år, når de oprettes under en organisation, og op til 14 dage, når de oprettes på en brugerkonto. Eksisterende nøgler flytter med og gælder i op til 2 år.
-	Gsearch lukker den 26. november og afløses af Bifrost, en ny og forbedret søgetjeneste. Bifrost har andre endpoints og en anden inputstruktur, så du skal tilpasse dine løsninger, hvis du vil bruge den.
-
-
-
-Læs mere på klimadatastyrelsen.dk&#xD;
-Register: Alle&#xD;
-Status: I gang&#xD;
-Sagsreference: 80815&#xD;
 </content>
   </entry>
   <entry>

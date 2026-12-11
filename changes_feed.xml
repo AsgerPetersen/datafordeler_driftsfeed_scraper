@@ -6,7 +6,7 @@
   <subtitle
     type="text"></subtitle>
   <id>serviceChanges</id>
-  <updated>2026-12-03T10:12:46Z</updated>
+  <updated>2026-12-11T10:59:54Z</updated>
   <entry>
     <id>81264</id>
     <title
@@ -182,6 +182,32 @@ Service: Fildownload (HTTPS)&#xD;
 Status: Planlagt&#xD;
 Sagsreference: 81641&#xD;
 Tidsangivelse: 15. december 2026&#xD;
+</content>
+  </entry>
+  <entry>
+    <id>82620</id>
+    <title
+      type="text">Region Østdanmark med i kommende modelændring for MAT og EBR</title>
+    <updated>2026-12-11T10:59:54Z</updated>
+    <link
+      rel="alternate"
+      href="https://datafordeler.dk/drift/aendringer/82620" />
+    <content
+      type="text">Besked: Region Østdanmark med i kommende modelændring for MAT og EBR
+
+I de nye modelversioner af Matriklen (MAT) og Ejendomsbeliggenhedsregistret (EBR) er Region Østdanmark inkluderet. Modelversionerne er planlagt til at blive sat i drift i marts 2027.
+
+De nye modelversioner er offentliggjort i objektkataloget og kan ses på https://grunddatamodel.datafordeler.dk/objekttypekatalog_to_be
+
+Læs mere om ændringerne i dokumentation for Matriklen
+
+Fra marts 2027 forventes en periode med paralleldrift på seks måneder, hvor både de nye og de eksisterende tjenesteversioner vil være tilgængelige.
+
+Bemærk Den nye Region Østdanmark vil først fremgå af de nye tjenesteversioner, når modelændringerne er sat i drift i marts 2027.&#xD;
+Register: Ejendomsbeliggenhedsregisteret (EBR), Matriklen (MAT)&#xD;
+Status: Forventet&#xD;
+Sagsreference: 82620&#xD;
+Tidsangivelse: Marts 2027&#xD;
 </content>
   </entry>
   <entry>
