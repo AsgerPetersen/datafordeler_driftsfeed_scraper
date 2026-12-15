@@ -176,30 +176,6 @@ Periode slut: 1/1/0001 12:00:00 AM&#xD;
 </content>
   </entry>
   <entry>
-    <id>82716</id>
-    <title
-      type="text">Test04 og Test06 servicevindue onsdag den 9. december fra klokken 17:00 til klokken 20:00</title>
-    <updated>2026-12-09T18:05:53Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/82716" />
-    <content
-      type="text">Besked: Test04 og Test06 servicevindue onsdag den 9. december fra klokken 17:00 til klokken 20:00
-
-09.12.2026 Klokken 19:00: Test04 og Test06 er tilgængelig igen.
-
-Der gennemføres et planlagt servicevindue på Test04 og Test06 onsdag den 9. december 2026 fra klokken 17:00 til klokken 20:00.
-
-Der vil i tidsrummet være nedetid på testmiljøerne.&#xD;
-Register: Alle&#xD;
-Service: Webservice, Filudtræk (FTP), Hændelser, Dataopdatering, Selvbetjening, Fildownload (HTTPS), GraphQL, Datafordeler Administration&#xD;
-Status: Gennemført&#xD;
-Sagsreference: 82716&#xD;
-Periode start: 1/1/0001 12:00:00 AM&#xD;
-Periode slut: 1/1/0001 12:00:00 AM&#xD;
-</content>
-  </entry>
-  <entry>
     <id>78219</id>
     <title
       type="text">Det er ikke muligt at bruge "Forgot Password/Glemt adgangskode"</title>
