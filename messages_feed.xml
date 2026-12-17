@@ -6,7 +6,7 @@
   <subtitle
     type="text"></subtitle>
   <id>serviceMessages</id>
-  <updated>2026-12-17T13:02:51Z</updated>
+  <updated>2026-12-17T15:17:58Z</updated>
   <entry>
     <id>82723</id>
     <title
@@ -205,12 +205,14 @@ Periode slut: 1/1/0001 12:00:00 AM&#xD;
     <id>82857</id>
     <title
       type="text">Geodanmark Ortofoto forår WMTS</title>
-    <updated>2026-12-17T13:02:51Z</updated>
+    <updated>2026-12-17T15:17:58Z</updated>
     <link
       rel="alternate"
       href="https://datafordeler.dk/drift/meddelelser/82857" />
     <content
       type="text">Besked: Geodanmark Ortofoto forår WMTS
+
+17.12.2026 klokken 16:15: Der lukkes midlertidigt for adgangen til data via WMTS og WEBM. Der opstod den 15. december 2026 kl. 22:00 en hændelse, der har medført et ikke-entydigt datagrundlag med blandede 2025- og 2026-data. Det er fortsat muligt at tilgå 2026 data via WMS. Åbning for adgangen til 2026 data via WMTS og WEBM er planlagt til mandag den 21. december 2026. Ny status følger senest i morgen fredag klokken 10:00.
 
 17.12.2026 klokken 12:00: Der vises i øjeblikket 2025-ortofotos i stedet for 2026, i nogle af de inderste zoomniveauer, for tjenesten Geodanmark Ortofoto forår WMTS . Løsning af problemet er i gang.&#xD;
 Register: GeoDanmark Ortofoto&#xD;
