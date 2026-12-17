@@ -6,7 +6,7 @@
   <subtitle
     type="text"></subtitle>
   <id>serviceMessages</id>
-  <updated>2026-12-10T08:38:18Z</updated>
+  <updated>2026-12-17T13:02:51Z</updated>
   <entry>
     <id>82723</id>
     <title
@@ -100,14 +100,14 @@ Sagsreference: 75014&#xD;
     <id>80502</id>
     <title
       type="text">Paralleldrift på Test04 ophører den 15. december 2026</title>
-    <updated>2026-12-04T12:33:17Z</updated>
+    <updated>2026-12-16T08:26:23Z</updated>
     <link
       rel="alternate"
       href="https://datafordeler.dk/drift/meddelelser/80502" />
     <content
       type="text">Besked: Paralleldrift på Test04 ophører den 15. december 2026
 
-Datafordeleren har fastsat dato for ophør af drift på alle ikke-moderniserede tjenester og funktioner på Test04 til den 15. december 2026 klokken 8:00.
+Datafordeleren har fastsat dato for ophør af drift på alle ikke-moderniserede tjenester og funktioner på Test04 til den 15. december 2026 klokken 8:00. 
 
 Følgende ikke-moderniserede tjenester og funktioner lukker på Datafordelerens testmiljø Test04 den 15. december 2026:
 
@@ -121,36 +121,16 @@ Tjenesteudfasning 
 	REST-tjenester
 	WMS/WMTS/WCS på ikke-moderniseret adgang
 	Hændelser
-	Filudtræk
+	Filudtræk 
 
 
 
-Læs mere om udfasningen&#xD;
+Læs mere om udfasningen 
+
+ &#xD;
 Register: Alle&#xD;
-Status: I gang&#xD;
+Status: Løst&#xD;
 Sagsreference: 80502&#xD;
-</content>
-  </entry>
-  <entry>
-    <id>82158</id>
-    <title
-      type="text">PROD servicevindue tirsdag den 15. december fra klokken 17:00 til klokken 23:00</title>
-    <updated>2026-12-04T12:31:48Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/82158" />
-    <content
-      type="text">Besked: PROD servicevindue tirsdag den 15. december fra klokken 17:00 til klokken 23:00
-
-Der er planlagt servicevindue på PROD tirsdag den 15. december 2026 fra klokken 17:00 til klokken 23:00.
-
-Der vil i tidsrummet være nedetid på op til 3 timer på webservices, GraphQL-tjenester, Filudtræk (FTP), Fildownload (HTTPS), dataopdatering og hændelser, samt på Selvbetjening og Datafordeler Administration.&#xD;
-Register: Alle&#xD;
-Service: Webservice, Filudtræk (FTP), Hændelser, Dataopdatering, Selvbetjening, Fildownload (HTTPS), GraphQL, Datafordeler Administration&#xD;
-Status: Planlagt&#xD;
-Sagsreference: 82158&#xD;
-Periode start: 1/1/0001 12:00:00 AM&#xD;
-Periode slut: 1/1/0001 12:00:00 AM&#xD;
 </content>
   </entry>
   <entry>
@@ -173,6 +153,70 @@ Status: Planlagt&#xD;
 Sagsreference: 82351&#xD;
 Periode start: 1/1/0001 12:00:00 AM&#xD;
 Periode slut: 1/1/0001 12:00:00 AM&#xD;
+</content>
+  </entry>
+  <entry>
+    <id>82835</id>
+    <title
+      type="text">PROD servicevindue tirsdag den 22. december fra klokken 17:30 til klokken 20:30</title>
+    <updated>2026-12-16T13:35:07Z</updated>
+    <link
+      rel="alternate"
+      href="https://datafordeler.dk/drift/meddelelser/82835" />
+    <content
+      type="text">Besked: PROD servicevindue tirsdag den 22. december fra klokken 17:30 til klokken 20:30
+
+Der er planlagt servicevindue på PROD tirsdag den 22. december 2026 klokken 17:30 til klokken 20:30.
+
+Der vil i tidsrummet være nedetid på Datafordeler Administration, Fildownload (HTTPS), Filudtræk (FTP), hændelser og dataopdatering.&#xD;
+Register: Alle&#xD;
+Service: Filudtræk (FTP), Hændelser, Dataopdatering, Fildownload (HTTPS), Datafordeler Administration&#xD;
+Status: Planlagt&#xD;
+Sagsreference: 82835&#xD;
+Periode start: 1/1/0001 12:00:00 AM&#xD;
+Periode slut: 1/1/0001 12:00:00 AM&#xD;
+</content>
+  </entry>
+  <entry>
+    <id>82836</id>
+    <title
+      type="text">Test04 og Test06 servicevindue mandag den 21. december fra klokken 17:00 til klokken 02:00</title>
+    <updated>2026-12-16T13:35:26Z</updated>
+    <link
+      rel="alternate"
+      href="https://datafordeler.dk/drift/meddelelser/82836" />
+    <content
+      type="text">Besked: Test04 og Test06 servicevindue mandag den 21. december fra klokken 17:00 til klokken 02:00
+
+Der er planlagt servicevindue på Test04 og Test06, mandag den 21. december 2026 fra klokken 17:00 til klokken 02:00.
+
+Test-miljøerne vil være utilgængelige i hele perioden både på webservices, Fildownload (HTTPS) og Filudtræk (FTP), samt test-miljøernes Administrationsportal, Selvbetjening og Datafordeler Administration.
+
+Dataopdatering og hændelser på test-miljøerne vil i hele tidsrummet være sat på pause.&#xD;
+Register: Alle&#xD;
+Service: Webservice, Filudtræk (FTP), Hændelser, Dataopdatering, Selvbetjening, Fildownload (HTTPS), Datafordeler Administration&#xD;
+Status: Planlagt&#xD;
+Sagsreference: 82836&#xD;
+Periode start: 1/1/0001 12:00:00 AM&#xD;
+Periode slut: 1/1/0001 12:00:00 AM&#xD;
+</content>
+  </entry>
+  <entry>
+    <id>82857</id>
+    <title
+      type="text">Geodanmark Ortofoto forår WMTS</title>
+    <updated>2026-12-17T13:02:51Z</updated>
+    <link
+      rel="alternate"
+      href="https://datafordeler.dk/drift/meddelelser/82857" />
+    <content
+      type="text">Besked: Geodanmark Ortofoto forår WMTS
+
+17.12.2026 klokken 12:00: Der vises i øjeblikket 2025-ortofotos i stedet for 2026, i nogle af de inderste zoomniveauer, for tjenesten Geodanmark Ortofoto forår WMTS . Løsning af problemet er i gang.&#xD;
+Register: GeoDanmark Ortofoto&#xD;
+Service: Webservice&#xD;
+Status: I gang&#xD;
+Sagsreference: 82857&#xD;
 </content>
   </entry>
   <entry>
