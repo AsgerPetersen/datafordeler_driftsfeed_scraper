@@ -6,7 +6,7 @@
   <subtitle
     type="text"></subtitle>
   <id>serviceMessages</id>
-  <updated>2026-12-21T12:44:55Z</updated>
+  <updated>2026-12-22T08:11:53Z</updated>
   <entry>
     <id>82723</id>
     <title
@@ -217,7 +217,7 @@ Periode slut: 1/1/0001 12:00:00 AM&#xD;
     <id>82836</id>
     <title
       type="text">Test04 og Test06 servicevindue mandag den 21. december fra klokken 17:00 til klokken 02:00</title>
-    <updated>2026-12-16T13:35:26Z</updated>
+    <updated>2026-12-22T06:30:32Z</updated>
     <link
       rel="alternate"
       href="https://datafordeler.dk/drift/meddelelser/82836" />
@@ -228,10 +228,10 @@ Der er planlagt servicevindue på Test04 og Test06, mandag den 21. december 2026
 
 Test-miljøerne vil være utilgængelige i hele perioden både på webservices, Fildownload (HTTPS) og Filudtræk (FTP), samt test-miljøernes Administrationsportal, Selvbetjening og Datafordeler Administration.
 
-Dataopdatering og hændelser på test-miljøerne vil i hele tidsrummet være sat på pause.&#xD;
+Dataopdatering og hændelser på test-miljøerne vil i hele tidsrummet være sat på pause. &#xD;
 Register: Alle&#xD;
 Service: Webservice, Filudtræk (FTP), Hændelser, Dataopdatering, Selvbetjening, Fildownload (HTTPS), Datafordeler Administration&#xD;
-Status: Planlagt&#xD;
+Status: Gennemført&#xD;
 Sagsreference: 82836&#xD;
 Periode start: 1/1/0001 12:00:00 AM&#xD;
 Periode slut: 1/1/0001 12:00:00 AM&#xD;
@@ -241,14 +241,14 @@ Periode slut: 1/1/0001 12:00:00 AM&#xD;
     <id>82857</id>
     <title
       type="text">Geodanmark Ortofoto forår WMTS</title>
-    <updated>2026-12-21T12:44:55Z</updated>
+    <updated>2026-12-22T08:11:53Z</updated>
     <link
       rel="alternate"
       href="https://datafordeler.dk/drift/meddelelser/82857" />
     <content
       type="text">Besked: Geodanmark Ortofoto forår WMTS
 
-12.12.2026 klokken 13:20: Adgangen til 2026 data via WMTS og WEBM er åbnet igen.
+22.12.2026 klokken 09:00: Adgangen til 2026 data via WMTS og WEBM blev åbnet igen den 21. december.
 
 18.12.2026 klokken 09:45: Adgangen til data via WMTS og WEBM er fortsat midlertidigt lukket frem til mandag den 21. december 2026. Det er uændret, at 2026 data er tilgængelig via WMS. 
 
@@ -279,29 +279,6 @@ Register: Det Centrale Personregister (CPR), Ejerfortegnelsen (EJF)&#xD;
 Service: Fildownload (HTTPS)&#xD;
 Status: Løst&#xD;
 Sagsreference: 82680&#xD;
-</content>
-  </entry>
-  <entry>
-    <id>78219</id>
-    <title
-      type="text">Det er ikke muligt at bruge "Forgot Password/Glemt adgangskode"</title>
-    <updated>2026-12-18T11:20:37Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/78219" />
-    <content
-      type="text">Besked: Det er ikke muligt at bruge "Forgot Password/Glemt adgangskode"
-
-18.12.2026 klokken 10:15: Problemet er blevet løst.
-
-09.11.2026 klokken 15:00: Løsning af problemet er blevet udskudt, og forventes løst i midten af december 2026.
-
-19.10.2026 klokken 14:00: Problemet forventes løst i det planlagte servicevindue den 9. november 2026.
-
-25.08.2026 klokken 11:15: Det er ikke muligt at bruge "Forgot Password/Glemt adgangskode", når anvenderen skal logge på Datafordeleren via  Datafordelerens Administration. Det gælder også for Testmiljøer på Datafordeler Administration. Selvbetjeningen til adgang med Webbruger er ikke berørt. Der bliver arbejdet på at løse problemet. &#xD;
-Register: Alle&#xD;
-Status: Løst&#xD;
-Sagsreference: 78219&#xD;
 </content>
   </entry>
   <entry>
