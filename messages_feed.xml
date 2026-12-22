@@ -6,7 +6,7 @@
   <subtitle
     type="text"></subtitle>
   <id>serviceMessages</id>
-  <updated>2026-12-22T08:11:53Z</updated>
+  <updated>2026-12-22T15:00:55Z</updated>
   <entry>
     <id>82723</id>
     <title
@@ -149,6 +149,28 @@ Læs mere om udfasningen
 Register: Alle&#xD;
 Status: Løst&#xD;
 Sagsreference: 80502&#xD;
+</content>
+  </entry>
+  <entry>
+    <id>83110</id>
+    <title
+      type="text">PROD servicevindue onsdag den 6. januar fra klokken 17:00 til klokken 20:00</title>
+    <updated>2026-12-22T11:19:18Z</updated>
+    <link
+      rel="alternate"
+      href="https://datafordeler.dk/drift/meddelelser/83110" />
+    <content
+      type="text">Besked: PROD servicevindue onsdag den 6. januar fra klokken 17:00 til klokken 20:00
+
+Der er planlagt servicevindue på PROD onsdag den 6. januar 2027 fra klokken 17:00 til klokken 20:00.
+
+Der vil i tidsrummet være nedetid på op til en time på webservices, GraphQL-tjenester og Fildownload (HTTPS).&#xD;
+Register: Alle&#xD;
+Service: Webservice, Fildownload (HTTPS), GraphQL&#xD;
+Status: Planlagt&#xD;
+Sagsreference: 83110&#xD;
+Periode start: 1/1/0001 12:00:00 AM&#xD;
+Periode slut: 1/1/0001 12:00:00 AM&#xD;
 </content>
   </entry>
   <entry>
@@ -361,6 +383,25 @@ Register: Ejendomsbeliggenhedsregisteret (EBR), Ejerfortegnelsen (EJF), Matrikle
 Service: Dataopdatering&#xD;
 Status: Løst&#xD;
 Sagsreference: 82694&#xD;
+</content>
+  </entry>
+  <entry>
+    <id>83115</id>
+    <title
+      type="text">Manglende dataopdatering til Skatteforvaltningens Virksomhedsregister (SVR)</title>
+    <updated>2026-12-22T15:00:55Z</updated>
+    <link
+      rel="alternate"
+      href="https://datafordeler.dk/drift/meddelelser/83115" />
+    <content
+      type="text">Besked: Manglende dataopdatering til Skatteforvaltningens Virksomhedsregister (SVR)
+
+22.12.2026 klokken 16:00: Dataopdatering til Skatteforvaltningens Virksomhedsregister er stoppet. Data er sidst opdateret den 17.12.2026.
+Der arbejdes på at løse problemet.&#xD;
+Register: Skatteforvaltningens Virksomhedsregister (SVR)&#xD;
+Service: Dataopdatering&#xD;
+Status: I gang&#xD;
+Sagsreference: 83115&#xD;
 </content>
   </entry>
 </feed>
