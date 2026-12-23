@@ -6,7 +6,7 @@
   <subtitle
     type="text"></subtitle>
   <id>serviceMessages</id>
-  <updated>2026-12-22T15:00:55Z</updated>
+  <updated>2026-12-23T05:45:06Z</updated>
   <entry>
     <id>82723</id>
     <title
@@ -115,43 +115,6 @@ Sagsreference: 75014&#xD;
 </content>
   </entry>
   <entry>
-    <id>80502</id>
-    <title
-      type="text">Paralleldrift på Test04 ophører den 15. december 2026</title>
-    <updated>2026-12-16T08:26:23Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/80502" />
-    <content
-      type="text">Besked: Paralleldrift på Test04 ophører den 15. december 2026
-
-Datafordeleren har fastsat dato for ophør af drift på alle ikke-moderniserede tjenester og funktioner på Test04 til den 15. december 2026 klokken 8:00. 
-
-Følgende ikke-moderniserede tjenester og funktioner lukker på Datafordelerens testmiljø Test04 den 15. december 2026:
-
-	Adgang med Webbruger/Tjenestebruger 
-
-
-
-Tjenesteudfasning 
-
-	Sammenstillede WFS-tjenester på Geoserver
-	REST-tjenester
-	WMS/WMTS/WCS på ikke-moderniseret adgang
-	Hændelser
-	Filudtræk 
-
-
-
-Læs mere om udfasningen 
-
- &#xD;
-Register: Alle&#xD;
-Status: Løst&#xD;
-Sagsreference: 80502&#xD;
-</content>
-  </entry>
-  <entry>
     <id>83110</id>
     <title
       type="text">PROD servicevindue onsdag den 6. januar fra klokken 17:00 til klokken 20:00</title>
@@ -177,7 +140,7 @@ Periode slut: 1/1/0001 12:00:00 AM&#xD;
     <id>82835</id>
     <title
       type="text">PROD servicevindue tirsdag den 22. december fra klokken 17:30 til klokken 20:30</title>
-    <updated>2026-12-16T13:35:07Z</updated>
+    <updated>2026-12-23T05:45:06Z</updated>
     <link
       rel="alternate"
       href="https://datafordeler.dk/drift/meddelelser/82835" />
@@ -186,10 +149,10 @@ Periode slut: 1/1/0001 12:00:00 AM&#xD;
 
 Der er planlagt servicevindue på PROD tirsdag den 22. december 2026 klokken 17:30 til klokken 20:30.
 
-Der vil i tidsrummet være nedetid på Datafordeler Administration, Fildownload (HTTPS), Filudtræk (FTP), hændelser og dataopdatering.&#xD;
+Der vil i tidsrummet være nedetid på Datafordeler Administration, Fildownload (HTTPS), Filudtræk (FTP), hændelser og dataopdatering. &#xD;
 Register: Alle&#xD;
 Service: Filudtræk (FTP), Hændelser, Dataopdatering, Fildownload (HTTPS), Datafordeler Administration&#xD;
-Status: Planlagt&#xD;
+Status: Gennemført&#xD;
 Sagsreference: 82835&#xD;
 Periode start: 1/1/0001 12:00:00 AM&#xD;
 Periode slut: 1/1/0001 12:00:00 AM&#xD;
@@ -236,94 +199,6 @@ Periode slut: 1/1/0001 12:00:00 AM&#xD;
 </content>
   </entry>
   <entry>
-    <id>82836</id>
-    <title
-      type="text">Test04 og Test06 servicevindue mandag den 21. december fra klokken 17:00 til klokken 02:00</title>
-    <updated>2026-12-22T06:30:32Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/82836" />
-    <content
-      type="text">Besked: Test04 og Test06 servicevindue mandag den 21. december fra klokken 17:00 til klokken 02:00
-
-Der er planlagt servicevindue på Test04 og Test06, mandag den 21. december 2026 fra klokken 17:00 til klokken 02:00.
-
-Test-miljøerne vil være utilgængelige i hele perioden både på webservices, Fildownload (HTTPS) og Filudtræk (FTP), samt test-miljøernes Administrationsportal, Selvbetjening og Datafordeler Administration.
-
-Dataopdatering og hændelser på test-miljøerne vil i hele tidsrummet være sat på pause. &#xD;
-Register: Alle&#xD;
-Service: Webservice, Filudtræk (FTP), Hændelser, Dataopdatering, Selvbetjening, Fildownload (HTTPS), Datafordeler Administration&#xD;
-Status: Gennemført&#xD;
-Sagsreference: 82836&#xD;
-Periode start: 1/1/0001 12:00:00 AM&#xD;
-Periode slut: 1/1/0001 12:00:00 AM&#xD;
-</content>
-  </entry>
-  <entry>
-    <id>82857</id>
-    <title
-      type="text">Geodanmark Ortofoto forår WMTS</title>
-    <updated>2026-12-22T08:11:53Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/82857" />
-    <content
-      type="text">Besked: Geodanmark Ortofoto forår WMTS
-
-22.12.2026 klokken 09:00: Adgangen til 2026 data via WMTS og WEBM blev åbnet igen den 21. december.
-
-18.12.2026 klokken 09:45: Adgangen til data via WMTS og WEBM er fortsat midlertidigt lukket frem til mandag den 21. december 2026. Det er uændret, at 2026 data er tilgængelig via WMS. 
-
-17.12.2026 klokken 16:15: Der lukkes midlertidigt for adgangen til data via WMTS og WEBM. Der opstod den 15. december 2026 klokken 22:00 en hændelse, der har medført et ikke-entydigt datagrundlag med blandede 2025- og 2026-data. Det er fortsat muligt at tilgå 2026 data via WMS. Åbning for adgangen til 2026 data via WMTS og WEBM er planlagt til mandag den 21. december 2026. Ny status følger senest i morgen fredag klokken 10:00.
-
-17.12.2026 klokken 12:00: Der vises i øjeblikket 2025-ortofotos i stedet for 2026, i nogle af de inderste zoomniveauer, for tjenesten Geodanmark Ortofoto forår WMTS . Løsning af problemet er i gang. &#xD;
-Register: GeoDanmark Ortofoto&#xD;
-Service: Webservice&#xD;
-Status: Løst&#xD;
-Sagsreference: 82857&#xD;
-</content>
-  </entry>
-  <entry>
-    <id>82680</id>
-    <title
-      type="text">CPR og Ejerfortegnelsen (EJF) har ikke genereret Delta Fildownload</title>
-    <updated>2026-12-21T08:07:52Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/82680" />
-    <content
-      type="text">Besked: CPR og Ejerfortegnelsen (EJF) har ikke genereret Delta Fildownload
-
-21.12.2026, klokken 9:05: Problemet er løst. Delta Fildownloads for CPR og Ejerfortegnelsen generes igen, fra lørdag den 19.12.2026.
-
-Delta Fildownload for CPR og Ejerfortegnelsen er ikke genereret og leveret natten til fredag 18.12.2026. Delta Fildownload bliver forventet genereret natten til lørdag 19.12.2026 og leveret som normalt. &#xD;
-Register: Det Centrale Personregister (CPR), Ejerfortegnelsen (EJF)&#xD;
-Service: Fildownload (HTTPS)&#xD;
-Status: Løst&#xD;
-Sagsreference: 82680&#xD;
-</content>
-  </entry>
-  <entry>
-    <id>82681</id>
-    <title
-      type="text">Ustabilitet på kald til GraphQL</title>
-    <updated>2026-12-21T08:26:36Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/82681" />
-    <content
-      type="text">Besked: Ustabilitet på kald til GraphQL
-
-21.12.2026 klokken 09:25: Problemet er løst.
-
-18.12.2028 klokken 09:30: Anvendere kan opleve, at kald til GraphQL svarer ustabilt, hvor enkelte kald har længere svartid eller giver en fejl. Ved besked om fejl skal anvenderen kalde igen. Vi arbejder på at løse problemet. &#xD;
-Register: Alle&#xD;
-Service: GraphQL&#xD;
-Status: Løst&#xD;
-Sagsreference: 82681&#xD;
-</content>
-  </entry>
-  <entry>
     <id>83102</id>
     <title
       type="text">GraphQL CVR v3: Fejl i DAF_RegisterImportStatus og CVR_Events</title>
@@ -363,26 +238,6 @@ Register: Alle&#xD;
 Service: Datafordeler Administration&#xD;
 Status: I gang&#xD;
 Sagsreference: 83108&#xD;
-</content>
-  </entry>
-  <entry>
-    <id>82694</id>
-    <title
-      type="text">Forsinkelser på opdatering af data for EBR, EJF og MAT</title>
-    <updated>2026-12-21T08:08:09Z</updated>
-    <link
-      rel="alternate"
-      href="https://datafordeler.dk/drift/meddelelser/82694" />
-    <content
-      type="text">Besked: Forsinkelser på opdatering af data for EBR, EJF og MAT
-
-21.12.2026 klokken 8:50: Der normal drift for dataopdatering for Ejendomsbeliggenhedsregisteret (EBR), Ejerfortegnelsen (EJF) og Matriklen (MAT)
-
-18.12.2026 klokken 11:30: Der er i øjeblikket forsinkelser på opdatering af data for Ejendomsbeliggenhedsregisteret (EBR), Ejerfortegnelsen (EJF) og Matriklen (MAT). Vi arbejder på at løse problemet. &#xD;
-Register: Ejendomsbeliggenhedsregisteret (EBR), Ejerfortegnelsen (EJF), Matriklen (MAT)&#xD;
-Service: Dataopdatering&#xD;
-Status: Løst&#xD;
-Sagsreference: 82694&#xD;
 </content>
   </entry>
   <entry>
